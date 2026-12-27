@@ -50,6 +50,7 @@ from .timemixerpp import TimeMixerPP
 from .totem import TOTEM
 from .tslanet import TSLANet
 from .tkan import TKAN
+from .s_mamba import SMamba
 
 # naive imputation methods
 from .locf import LOCF
@@ -104,6 +105,7 @@ __all__ = [
     "TOTEM",
     "TSLANet",
     "TKAN",
+    "SMamba",
     # naive imputation methods
     "LOCF",
     "Mean",

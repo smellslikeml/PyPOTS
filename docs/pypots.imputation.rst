@@ -154,6 +154,15 @@ pypots.imputation.tkan
    :show-inheritance:
    :inherited-members:
 
+pypots.imputation.s_mamba
+------------------------------------
+
+.. automodule:: pypots.imputation.s_mamba
+   :members:
+   :undoc-members:
+   :show-inheritance:
+   :inherited-members:
+
 pypots.imputation.itransformer
 ------------------------------------
 

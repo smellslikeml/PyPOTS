@@ -7,8 +7,13 @@ Frequently-used modules like self-attention modules of vanilla Transformer are p
 
 from .base_model_core import ModelCore
 from .loss import Criterion
+from .s_mamba import BackboneSMamba, MambaBlock, SMambaAutoEncoder, SMambaEncoderLayer
 
 __all__ = [
     "ModelCore",
     "Criterion",
+    "BackboneSMamba",
+    "MambaBlock",
+    "SMambaAutoEncoder",
+    "SMambaEncoderLayer",
 ]
